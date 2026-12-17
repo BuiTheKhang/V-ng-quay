@@ -1,0 +1,6 @@
+{
+  "name": "USB Lucky Draw Portal",
+  "description": "Internal Event Lucky Draw Portal - Hệ thống bốc thăm trúng thưởng nội bộ USB",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
